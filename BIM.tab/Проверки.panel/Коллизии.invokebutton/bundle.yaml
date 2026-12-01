@@ -1,0 +1,27 @@
+title:
+  ru: "Коллизии"
+  en_us: "Clashes"
+
+tooltip:
+  ru: >- 
+    Коллизии
+    
+    
+    1. Открыть документ и запустить плагин.
+    2. Настроить проверки на коллизии.
+    3. Запустить обработку.
+  en_us: >- 
+    Clashes checker
+    
+    
+    1. Open the document and run the plugin.
+    2. Configure clashes checks.
+    3. Run processing.
+
+assembly: RevitClashDetective.dll
+command_class: GetClashesCommand
+
+author: vlastroG
+
+min_revit_version: 2022
+max_revit_version: 2024
